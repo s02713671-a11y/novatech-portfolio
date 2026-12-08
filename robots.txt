@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://s02713671-a11y.github.io/novatech-portfolio/sitemap.xml
